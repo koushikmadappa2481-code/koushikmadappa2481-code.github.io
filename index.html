@@ -11,72 +11,72 @@
 <title>Koushik Madappa | Procurement Portfolio</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <style>
-:root{--bg:#060a16;--ink:#eaf0ff;--mute:#a7b3d4;--c1:#22d3ee;--c2:#8b5cf6;--c3:#f472b6;--c4:#fbbf24;--gl:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#0b1020;--ink:#f2f5ff}}
-:root[data-theme="dark"]{--bg:#060a16;--ink:#eaf0ff}
+:root{--bg:#0b1526;--ink:#e8edf5;--mute:#a3b2c7;--c1:#4a90d9;--c2:#2f6db5;--c3:#8cb8e6;--c4:#c9a54a;--gl:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:dark}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#0b1526;--ink:#e8edf5}}
+:root[data-theme="dark"]{--bg:#0b1526;--ink:#e8edf5}
 html{scroll-behavior:smooth;scroll-padding-top:70px;background:var(--bg)}*{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:hidden}
 a{color:inherit;text-decoration:none}.w{max-width:1120px;margin:0 auto;padding:0 20px;position:relative;z-index:2}
-#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--c1),var(--c2),var(--c3));z-index:99}
-#glow{position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(139,92,246,.22),transparent 65%);transform:translate(-50%,-50%);left:-999px;top:-999px}
-header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:rgba(6,10,22,.6);backdrop-filter:blur(14px);border-bottom:1px solid var(--gb)}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:var(--c4);z-index:99}
+#glow{display:none;position:fixed;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:1;background:radial-gradient(circle,rgba(74,144,217,.1),transparent 65%);transform:translate(-50%,-50%);left:-999px;top:-999px}
+header{position:fixed;top:env(safe-area-inset-top,0px);left:0;right:0;z-index:50;background:rgba(11,21,38,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--gb)}
 nav{display:flex;align-items:center;justify-content:space-between;height:58px;gap:14px}
-.logo{font-weight:900;letter-spacing:1px;background:linear-gradient(90deg,var(--c1),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo{font-weight:800;letter-spacing:1.5px;color:#fff}
 .nl{display:flex;gap:16px;font-size:13px;color:var(--mute);overflow-x:auto}.nl a:hover{color:var(--c1)}
-.btn{display:inline-block;padding:11px 24px;border-radius:999px;font-weight:700;font-size:14px;background:linear-gradient(90deg,var(--c1),var(--c2));color:#06101f;border:0;box-shadow:0 0 28px rgba(34,211,238,.35);transition:.25s;white-space:nowrap}
-.btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 0 44px rgba(139,92,246,.6)}.btn.o{background:transparent;color:var(--ink);border:1px solid var(--gb);box-shadow:none}
+.btn{display:inline-block;padding:11px 24px;border-radius:999px;font-weight:700;font-size:14px;background:var(--c2);color:#fff;border:1px solid var(--c2);box-shadow:none;transition:.25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px);background:var(--c1);border-color:var(--c1)}.btn.o{background:transparent;color:var(--ink);border:1px solid rgba(255,255,255,.3);box-shadow:none}.btn.o:hover{background:rgba(255,255,255,.08);border-color:var(--c3)}
 section{position:relative;padding:96px 0;overflow:hidden}.bg{position:absolute;inset:0;z-index:0;pointer-events:none}
-h2{font-size:clamp(30px,5vw,48px);margin:0 0 8px;line-height:1.1}h2 em{font-style:normal;background:linear-gradient(90deg,var(--c1),var(--c3));-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:var(--mute);margin:0 0 34px;max-width:680px}.k{font-size:12px;letter-spacing:3px;font-weight:800;color:var(--c1);text-transform:uppercase}
+h2{font-size:clamp(30px,5vw,48px);margin:0 0 8px;line-height:1.1}h2 em{font-style:normal;color:var(--c3)}
+.sub{color:var(--mute);margin:0 0 34px;max-width:680px}.k{font-size:12px;letter-spacing:3px;font-weight:800;color:var(--c4);text-transform:uppercase}
 .g{background:var(--gl);border:1px solid var(--gb);backdrop-filter:blur(12px);border-radius:22px;padding:24px;transition:transform .15s,border-color .3s,box-shadow .3s;transform-style:preserve-3d}
-.g:hover{border-color:var(--c1);box-shadow:0 0 40px rgba(34,211,238,.18)}.g h3{margin:6px 0;font-size:19px}.g p,.g li{color:var(--mute);font-size:15px;margin:0}
+.g:hover{border-color:rgba(140,184,230,.5);box-shadow:0 8px 30px rgba(0,0,0,.25)}.g h3{margin:6px 0;font-size:19px}.g p,.g li{color:var(--mute);font-size:15px;margin:0}
 .rv{opacity:0;transform:translateY(40px);transition:opacity .8s,transform .8s}.rv.on{opacity:1;transform:none}
 /* hero */
-#hero{min-height:100vh;display:flex;align-items:center;background:radial-gradient(ellipse at 20% 10%,#1b1450,transparent 55%),radial-gradient(ellipse at 90% 80%,#06324a,transparent 55%),#060a16;padding-top:90px}
+#hero{min-height:100vh;display:flex;align-items:center;background:radial-gradient(ellipse at 20% 10%,#16305a,transparent 55%),radial-gradient(ellipse at 90% 80%,#10263f,transparent 55%),#0b1526;padding-top:90px}
 #net{position:absolute;inset:0;width:100%;height:100%}.hg{display:grid;grid-template-columns:1.25fr 1fr;gap:40px;align-items:center}
-.pill{display:inline-block;border:1px solid var(--c1);color:var(--c1);padding:5px 16px;border-radius:999px;font-size:13px;font-weight:700;animation:pu 2.4s infinite}
-@keyframes pu{50%{box-shadow:0 0 24px rgba(34,211,238,.6)}}
-h1{font-size:clamp(44px,9vw,104px);line-height:.95;margin:18px 0 10px;font-weight:900;letter-spacing:-2px;background:linear-gradient(100deg,#fff,var(--c1),var(--c2),var(--c3),#fff);background-size:300% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 8s linear infinite}
-@keyframes sh{to{background-position:-300% 0}}.ty{font-size:clamp(18px,3vw,28px);font-weight:700;min-height:1.6em}.ty b{color:var(--c3)}.ty i{border-right:3px solid var(--c1);animation:bl .8s infinite}@keyframes bl{50%{border-color:transparent}}
+.pill{display:inline-block;border:1px solid var(--c4);color:var(--c4);padding:5px 16px;border-radius:999px;font-size:13px;font-weight:700}
+@keyframes pu{50%{box-shadow:0 0 24px rgba(201,165,74,.4)}}
+h1{font-size:clamp(44px,9vw,104px);line-height:.95;margin:18px 0 10px;font-weight:900;letter-spacing:-2px;color:#fff}
+@keyframes sh{to{background-position:-300% 0}}.ty{color:var(--c3);font-size:clamp(18px,3vw,28px);font-weight:700;min-height:1.6em}.ty b{color:#fff}.ty i{border-right:3px solid var(--c1);animation:bl .8s infinite}@keyframes bl{50%{border-color:transparent}}
 .hp{color:var(--mute);max-width:560px}.row{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.ph{position:relative;width:min(340px,76vw);aspect-ratio:1;justify-self:center}.ph:before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(var(--c1),var(--c2),var(--c3),var(--c4),var(--c1));animation:sp 6s linear infinite;filter:blur(2px)}
+.ph{position:relative;width:min(340px,76vw);aspect-ratio:1;justify-self:center}.ph:before{content:"";position:absolute;inset:-14px;border-radius:50%;border:2px solid var(--c4);opacity:.85}
 @keyframes sp{to{transform:rotate(360deg)}}.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border-radius:50%;border:6px solid var(--bg)}
 .fc{position:absolute;background:rgba(10,16,34,.8);border:1px solid var(--gb);border-radius:14px;padding:6px 13px;font-size:13px;font-weight:700;backdrop-filter:blur(8px);animation:fl 5s ease-in-out infinite}
 @keyframes fl{50%{transform:translateY(-14px)}}
-.mq{background:#0a1022;border-block:1px solid var(--gb);overflow:hidden;white-space:nowrap;padding:14px 0}.mq div{display:inline-block;animation:mq 40s linear infinite;color:var(--mute);font-weight:700;letter-spacing:1px}.mq span{color:var(--c3);margin:0 18px}
+.mq{background:#0e1b30;border-block:1px solid var(--gb);overflow:hidden;white-space:nowrap;padding:14px 0}.mq div{display:inline-block;animation:mq 40s linear infinite;color:var(--mute);font-weight:700;letter-spacing:1px}.mq span{color:var(--c4);margin:0 18px}
 @keyframes mq{to{transform:translateX(-50%)}}
 /* about */
-#about{background:linear-gradient(180deg,#0a1022,#0c1330)}.ab{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center}
-.dots{background-image:radial-gradient(rgba(34,211,238,.28) 1.2px,transparent 1.5px);background-size:22px 22px;opacity:.6}
+#about{background:linear-gradient(180deg,#0e1b30,#0f1f38)}.ab{display:grid;grid-template-columns:1.1fr 1fr;gap:34px;align-items:center}
+.dots{background-image:radial-gradient(rgba(140,184,230,.18) 1.2px,transparent 1.5px);background-size:22px 22px;opacity:.6}
 .arc{stroke-dasharray:6 8;animation:da 3s linear infinite}@keyframes da{to{stroke-dashoffset:-56}}.pin{animation:pu2 2s infinite}@keyframes pu2{50%{r:11;opacity:.5}}
 /* stats */
-#imp{background:linear-gradient(135deg,#1a0f3c,#08243a)}.st{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.st .g{text-align:center}.st b{display:block;font-size:clamp(36px,5vw,58px);line-height:1;background:linear-gradient(var(--c1),var(--c2));-webkit-background-clip:text;background-clip:text;color:transparent}.st span{color:var(--mute);font-size:14px}
-.bars{position:absolute;left:0;right:0;bottom:0;height:60%;display:flex;align-items:flex-end;gap:2%;padding:0 2%;opacity:.25}.bars i{flex:1;background:linear-gradient(var(--c1),transparent);border-radius:8px 8px 0 0;animation:gr 3s ease-in-out infinite alternate}
+#imp{background:linear-gradient(135deg,#13294b,#0e1f36)}.st{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}.st .g{text-align:center}.st b{display:block;font-size:clamp(36px,5vw,58px);line-height:1;color:#fff}.st span{color:var(--mute);font-size:14px}
+.bars{position:absolute;left:0;right:0;bottom:0;height:60%;display:flex;align-items:flex-end;gap:2%;padding:0 2%;opacity:.12}.bars i{flex:1;background:linear-gradient(var(--c1),transparent);border-radius:8px 8px 0 0;animation:gr 3s ease-in-out infinite alternate}
 @keyframes gr{from{height:15%}to{height:var(--h)}}
 /* experience */
 .ex{border-radius:28px;overflow:hidden;margin-bottom:28px;position:relative;border:1px solid var(--gb)}.ex .bg{z-index:0}.ex .in{position:relative;z-index:2;padding:34px;background:linear-gradient(90deg,rgba(4,8,20,.82),rgba(4,8,20,.45))}
-.ex h3{font-size:26px;margin:4px 0}.ex .meta{color:var(--c4);font-weight:700;font-size:14px}.ex ul{padding-left:20px;margin:14px 0 0}.ex li{color:#d3dcf5;margin:7px 0;font-size:15px}.scope{display:inline-block;margin-top:8px;background:rgba(255,255,255,.12);border-radius:10px;padding:5px 12px;font-size:13px}
-.sky{background:linear-gradient(#0b2a6b,#2f6fd6 55%,#ffb36b)}.cl{position:absolute;background:rgba(255,255,255,.55);border-radius:50px;filter:blur(14px);animation:dr 30s linear infinite}@keyframes dr{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
-.pl{position:absolute;font-size:46px;top:18%;animation:fy 16s linear infinite}@keyframes fy{from{transform:translateX(-10vw) rotate(0)}to{transform:translateX(110vw) rotate(0)}}
-.cir{background:#04160f}.cir svg{width:100%;height:100%}.cir path{fill:none;stroke:#2cffa0;stroke-width:2;stroke-dasharray:14 340;animation:cd 6s linear infinite;filter:drop-shadow(0 0 5px #2cffa0)}@keyframes cd{to{stroke-dashoffset:-354}}
-.steel{background:linear-gradient(135deg,#0a1a33,#1d3a66)}.ge{position:absolute;animation:sp 14s linear infinite;opacity:.35}
+.ex h3{font-size:26px;margin:4px 0}.ex .meta{color:var(--c4);font-weight:700;font-size:14px}.ex ul{padding-left:20px;margin:14px 0 0}.ex li{color:#d5deea;margin:7px 0;font-size:15px}.scope{display:inline-block;margin-top:8px;background:rgba(255,255,255,.12);border-radius:10px;padding:5px 12px;font-size:13px}
+.sky{background:linear-gradient(135deg,#14305a,#1f4677)}.cl{position:absolute;background:rgba(255,255,255,.10);border-radius:50px;filter:blur(14px);animation:dr 30s linear infinite}@keyframes dr{from{transform:translateX(-30vw)}to{transform:translateX(130vw)}}
+.pl{position:absolute;font-size:40px;opacity:.5;top:18%;animation:fy 16s linear infinite}@keyframes fy{from{transform:translateX(-10vw) rotate(0)}to{transform:translateX(110vw) rotate(0)}}
+.cir{background:#0f2340}.cir svg{width:100%;height:100%}.cir path{fill:none;stroke:#4a90d9;stroke-width:2;stroke-dasharray:14 340;animation:cd 6s linear infinite;opacity:.6}@keyframes cd{to{stroke-dashoffset:-354}}
+.steel{background:linear-gradient(135deg,#102542,#1b3a63)}.ge{position:absolute;animation:sp 14s linear infinite;opacity:.2}
 /* projects */
-#proj{background:radial-gradient(circle at 80% 0,#3a1160,transparent 50%),radial-gradient(circle at 0 100%,#07405a,transparent 50%),#0a0f22}
-.gr3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.ic{font-size:30px}.ch{display:inline-block;margin-top:12px;background:rgba(34,211,238,.14);color:var(--c1);font-weight:800;font-size:13px;padding:4px 12px;border-radius:999px}
+#proj{background:linear-gradient(180deg,#0e1b30,#0b1526)}
+.gr3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.ic{font-size:30px}.ch{display:inline-block;margin-top:12px;background:rgba(201,165,74,.14);color:var(--c4);font-weight:800;font-size:13px;padding:4px 12px;border-radius:999px}
 /* thesis */
-#th{background:#150a1f}.tg{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
+#th{background:#0f1f38}.tg{display:grid;grid-template-columns:1.1fr 1fr;gap:30px;align-items:center}
 .nd{animation:pu3 2.4s infinite}@keyframes pu3{50%{opacity:.25}}
 /* expertise */
-#exp{background:#071a2c;background-image:linear-gradient(rgba(34,211,238,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(34,211,238,.09) 1px,transparent 1px);background-size:40px 40px}
+#exp{background:#0b1526;background-image:linear-gradient(rgba(140,184,230,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(140,184,230,.05) 1px,transparent 1px);background-size:40px 40px}
 /* skills */
-#sk{background:linear-gradient(#0b1020,#10193a)}.chips{display:flex;flex-wrap:wrap;gap:9px}.chips span{background:var(--gl);border:1px solid var(--gb);border-radius:999px;padding:6px 14px;font-size:13.5px;transition:.2s}.chips span:hover{background:var(--c2);transform:translateY(-3px) rotate(-2deg)}
-.sg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}.eq{position:absolute;left:0;right:0;bottom:0;height:50%;display:flex;align-items:flex-end;gap:6px;padding:0 6px;opacity:.18}.eq i{flex:1;background:linear-gradient(var(--c3),transparent);animation:gr 2s ease-in-out infinite alternate}
+#sk{background:linear-gradient(#0e1b30,#0f2038)}.chips{display:flex;flex-wrap:wrap;gap:9px}.chips span{background:var(--gl);border:1px solid var(--gb);border-radius:999px;padding:6px 14px;font-size:13.5px;transition:.2s}.chips span:hover{background:var(--c2);border-color:var(--c2)}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-bottom:18px}.eq{position:absolute;left:0;right:0;bottom:0;height:50%;display:flex;align-items:flex-end;gap:6px;padding:0 6px;opacity:.08}.eq i{flex:1;background:linear-gradient(var(--c1),transparent);animation:gr 2s ease-in-out infinite alternate}
 /* edu */
-#edu{background:radial-gradient(circle at 50% 0,#2a1a5e,transparent 60%),#0a0d1e}.eg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.fo{position:absolute;font-size:40px;opacity:.14;animation:fl 7s ease-in-out infinite}
+#edu{background:radial-gradient(circle at 50% 0,#16305a,transparent 60%),#0b1526}.eg{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.fo{position:absolute;font-size:40px;opacity:.08;animation:fl 7s ease-in-out infinite}
 /* contact */
-#ct{background:radial-gradient(circle at 30% 30%,#3b1d8f,transparent 50%),radial-gradient(circle at 75% 70%,#0b5d6b,transparent 50%),#050813;text-align:center;padding:130px 0}
-.au{position:absolute;inset:-20%;background:conic-gradient(from 0deg,transparent,rgba(139,92,246,.25),transparent,rgba(34,211,238,.25),transparent);animation:sp 24s linear infinite}
-footer{text-align:center;color:var(--mute);font-size:13px;padding:26px 0 40px;background:#04060f}
+#ct{background:radial-gradient(circle at 30% 30%,#18375f,transparent 55%),radial-gradient(circle at 75% 70%,#10283f,transparent 55%),#0a1322;text-align:center;padding:130px 0}
+.au{display:none;position:absolute;inset:-20%;background:conic-gradient(from 0deg,transparent,rgba(74,144,217,.1),transparent,rgba(74,144,217,.1),transparent);animation:sp 24s linear infinite}
+footer{text-align:center;color:var(--mute);font-size:13px;padding:26px 0 40px;background:#08101d;border-top:1px solid var(--gb)}
 @media(max-width:860px){.hg,.ab,.tg{grid-template-columns:1fr}.st{grid-template-columns:1fr 1fr}.gr3,.eg{grid-template-columns:1fr 1fr}.sg{grid-template-columns:1fr}.nl{display:none}.ex .in{padding:24px}}
 @media(max-width:560px){.gr3,.eg{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
@@ -95,9 +95,9 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:26px 0 40px;ba
 <section id="about"><div class="bg dots"></div><div class="w ab"><div class="rv"><span class="k">About Me</span><h2>Engineer’s mind, <em>buyer’s edge</em></h2>
 <p class="sub" style="margin-bottom:14px">I combine an Industrial Engineering degree with an MSc in Supply Chain and Operations Management. I design purchasing strategies, run end-to-end RFI/RFP/RFQ and call-for-tender processes, evaluate suppliers on technical, quality and commercial requirements, and negotiate prices, terms and contracts.</p>
 <p class="sub">I deliver cost reduction through TCO analysis, cost-driver identification and structured negotiation, while securing supply continuity with Supply Planning, Quality and Engineering. I’m passionate about driving innovation and sustainability in sourcing, and I’m looking for CDI/CDD roles across France and Europe.</p></div>
-<div class="g rv"><svg viewBox="0 0 400 260" width="100%"><defs><linearGradient id="lg"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#f472b6"/></linearGradient></defs>
-<path class="arc" d="M300 60 Q200 -20 90 190" fill="none" stroke="url(#lg)" stroke-width="3"/><path class="arc" d="M300 60 Q190 20 90 190" fill="none" stroke="#8b5cf6" stroke-width="1.5" opacity=".6"/>
-<circle class="pin" cx="300" cy="60" r="8" fill="#22d3ee"/><circle class="pin" cx="90" cy="190" r="8" fill="#f472b6"/><text x="318" y="64" fill="#eaf0ff" font-size="14" font-weight="700">France</text><text x="108" y="214" fill="#eaf0ff" font-size="14" font-weight="700">India</text><text x="140" y="250" fill="#a7b3d4" font-size="12">Lyon · Toulouse · Bengaluru · Göteborg · Casablanca</text></svg></div></div></section>
+<div class="g rv"><svg viewBox="0 0 400 260" width="100%"><defs><linearGradient id="lg"><stop offset="0" stop-color="#4a90d9"/><stop offset="1" stop-color="#c9a54a"/></linearGradient></defs>
+<path class="arc" d="M300 60 Q200 -20 90 190" fill="none" stroke="url(#lg)" stroke-width="3"/><path class="arc" d="M300 60 Q190 20 90 190" fill="none" stroke="#8cb8e6" stroke-width="1.5" opacity=".6"/>
+<circle class="pin" cx="300" cy="60" r="8" fill="#4a90d9"/><circle class="pin" cx="90" cy="190" r="8" fill="#c9a54a"/><text x="318" y="64" fill="#e8edf5" font-size="14" font-weight="700">France</text><text x="108" y="214" fill="#e8edf5" font-size="14" font-weight="700">India</text><text x="140" y="250" fill="#a3b2c7" font-size="12">Lyon · Toulouse · Bengaluru · Göteborg · Casablanca</text></svg></div></div></section>
 
 <section id="imp"><div class="bars"><i style="--h:40%"></i><i style="--h:70%"></i><i style="--h:55%"></i><i style="--h:90%"></i><i style="--h:65%"></i><i style="--h:100%"></i><i style="--h:50%"></i><i style="--h:80%"></i><i style="--h:60%"></i><i style="--h:95%"></i></div>
 <div class="w"><span class="k">Impact Created</span><h2>Numbers that <em>speak</em></h2><p class="sub">Results from India, France and Sweden-based plants.</p>
@@ -133,9 +133,9 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:26px 0 40px;ba
 <div class="g rv"><div class="ic">🛡️</div><span class="k" style="font-size:11px">Volvo Group</span><h3>CAPSUS &amp; Country of Origin</h3><p>SPOC for capacity and sustainability risk management and origin activities across Powertrain plants in Lyon and Göteborg.</p><span class="ch">Supply continuity</span></div>
 <div class="g rv"><div class="ic">📊</div><span class="k" style="font-size:11px">Volvo Group</span><h3>Purchasing Index &amp; Power BI</h3><p>Executive dashboards, supplier portfolio optimisation and Customs &amp; Trade strategy using FTAs and origin certification.</p><span class="ch">Up to 10% savings</span></div></div></div></section>
 
-<section id="th"><svg class="bg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" style="opacity:.55"><g stroke="#f472b6" stroke-width="1.2" opacity=".5"><path d="M400 60L220 170M400 60L580 170M220 170L120 300M220 170L320 300M580 170L480 300M580 170L690 300"/></g><g stroke="#8b5cf6" stroke-width="1" opacity=".35"><path d="M120 300L70 430M120 300L170 430M320 300L270 430M320 300L370 430M480 300L440 430M480 300L530 430M690 300L650 430M690 300L740 430"/></g>
-<circle cx="400" cy="60" r="14" fill="#22d3ee"/><g fill="#8b5cf6"><circle cx="220" cy="170" r="11"/><circle cx="580" cy="170" r="11"/></g><g fill="#f472b6" class="nd"><circle cx="120" cy="300" r="8"/><circle cx="320" cy="300" r="8"/><circle cx="480" cy="300" r="8"/><circle cx="690" cy="300" r="8"/></g><g fill="#fb7185" class="nd" style="animation-delay:-1.2s"><circle cx="70" cy="430" r="6"/><circle cx="170" cy="430" r="6"/><circle cx="270" cy="430" r="6"/><circle cx="370" cy="430" r="6"/><circle cx="440" cy="430" r="6"/><circle cx="530" cy="430" r="6"/><circle cx="650" cy="430" r="6"/><circle cx="740" cy="430" r="6"/></g></svg>
-<div class="w tg"><div class="rv"><span class="k" style="color:var(--c3)">Master’s Thesis · emlyon</span><h2>Managing <em>Hidden Risks</em> in Tier-2 and Tier-3 Suppliers</h2><p class="sub">A comparative analysis of automotive and aerospace supply chains. A mixed-methods study of sub-tier supplier risk, supplier visibility and supply continuity, producing a practical sub-tier risk management framework for procurement organisations.</p></div>
+<section id="th"><svg class="bg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice" style="opacity:.4"><g stroke="#4a90d9" stroke-width="1.2" opacity=".35"><path d="M400 60L220 170M400 60L580 170M220 170L120 300M220 170L320 300M580 170L480 300M580 170L690 300"/></g><g stroke="#8cb8e6" stroke-width="1" opacity=".2"><path d="M120 300L70 430M120 300L170 430M320 300L270 430M320 300L370 430M480 300L440 430M480 300L530 430M690 300L650 430M690 300L740 430"/></g>
+<circle cx="400" cy="60" r="14" fill="#c9a54a"/><g fill="#4a90d9"><circle cx="220" cy="170" r="11"/><circle cx="580" cy="170" r="11"/></g><g fill="#8cb8e6" class="nd"><circle cx="120" cy="300" r="8"/><circle cx="320" cy="300" r="8"/><circle cx="480" cy="300" r="8"/><circle cx="690" cy="300" r="8"/></g><g fill="#4a6f9c" class="nd" style="animation-delay:-1.2s"><circle cx="70" cy="430" r="6"/><circle cx="170" cy="430" r="6"/><circle cx="270" cy="430" r="6"/><circle cx="370" cy="430" r="6"/><circle cx="440" cy="430" r="6"/><circle cx="530" cy="430" r="6"/><circle cx="650" cy="430" r="6"/><circle cx="740" cy="430" r="6"/></g></svg>
+<div class="w tg"><div class="rv"><span class="k">Master’s Thesis · emlyon</span><h2>Managing <em>Hidden Risks</em> in Tier-2 and Tier-3 Suppliers</h2><p class="sub">A comparative analysis of automotive and aerospace supply chains. A mixed-methods study of sub-tier supplier risk, supplier visibility and supply continuity, producing a practical sub-tier risk management framework for procurement organisations.</p></div>
 <div style="display:grid;gap:14px"><div class="g rv"><h3>🚗 Automotive</h3><p>Deep multi-tier networks where sub-tier failures can stop a plant.</p></div><div class="g rv"><h3>✈️ Aerospace</h3><p>Long lead times, strict qualification and high compliance needs.</p></div><div class="g rv"><h3>🧭 Output</h3><p>A framework to see and manage the risk nobody sees.</p></div></div></div></section>
 
 <section id="exp"><div class="w"><span class="k">Commodity Expertise</span><h2>What I <em>source</em></h2><p class="sub">Categories I have bought, benchmarked and negotiated.</p>
@@ -180,7 +180,7 @@ var W=['Strategic Sourcing','Supplier Performance','Contract Negotiation','Suppl
 var cv=document.getElementById('net'),cx=cv.getContext('2d'),P=[],mx=-999,my=-999;
 function rs(){cv.width=cv.offsetWidth;cv.height=cv.offsetHeight;P=[];var n=Math.min(70,Math.floor(cv.width/18));for(var i=0;i<n;i++)P.push({x:Math.random()*cv.width,y:Math.random()*cv.height,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5})}
 rs();addEventListener('resize',rs);cv.parentNode.addEventListener('pointermove',function(e){var r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
-function dr(){cx.clearRect(0,0,cv.width,cv.height);P.forEach(function(p,i){if(!rm){p.x+=p.vx;p.y+=p.vy}if(p.x<0||p.x>cv.width)p.vx*=-1;if(p.y<0||p.y>cv.height)p.vy*=-1;cx.fillStyle='rgba(34,211,238,.9)';cx.beginPath();cx.arc(p.x,p.y,2.2,0,6.3);cx.fill();for(var j=i+1;j<P.length;j++){var q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){cx.strokeStyle='rgba(139,92,246,'+(1-d/130)*.55+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}var m=Math.hypot(p.x-mx,p.y-my);if(m<170){cx.strokeStyle='rgba(244,114,182,'+(1-m/170)*.8+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mx,my);cx.stroke()}});if(!rm)requestAnimationFrame(dr)}
+function dr(){cx.clearRect(0,0,cv.width,cv.height);P.forEach(function(p,i){if(!rm){p.x+=p.vx;p.y+=p.vy}if(p.x<0||p.x>cv.width)p.vx*=-1;if(p.y<0||p.y>cv.height)p.vy*=-1;cx.fillStyle='rgba(140,184,230,.6)';cx.beginPath();cx.arc(p.x,p.y,2.2,0,6.3);cx.fill();for(var j=i+1;j<P.length;j++){var q=P[j],d=Math.hypot(p.x-q.x,p.y-q.y);if(d<130){cx.strokeStyle='rgba(74,144,217,'+(1-d/130)*.3+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(q.x,q.y);cx.stroke()}}var m=Math.hypot(p.x-mx,p.y-my);if(m<170){cx.strokeStyle='rgba(201,165,74,'+(1-m/170)*.4+')';cx.beginPath();cx.moveTo(p.x,p.y);cx.lineTo(mx,my);cx.stroke()}});if(!rm)requestAnimationFrame(dr)}
 dr();
 })();
 </script></body></html>
